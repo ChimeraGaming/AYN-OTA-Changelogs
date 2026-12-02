@@ -55,3 +55,31 @@
 
 </details>
 </details>
+
+---
+
+# AYN Odin 3 Portal - Software Changelog
+
+## 2026
+<details>
+<summary>View 2026 updates</summary>
+
+### Odin 3 Portal v1.0.0.259 (2026-12-02)
+<details>
+<summary>View changes</summary>
+
+1. Fixed the issue of flickering white stripes on the screen at 120Hz with a white background under low brightness and in dark surroundings.
+2. Fixed the issue that the fan keeps spinning after shutdown.
+3. Fully updated Google GApps.
+
+</details>
+
+### Odin 3 Portal Charging Specifications Update (2026-11-02)
+<details>
+<summary>Maximum Charging Rate</summary>
+
+- Maximum charging rate corrected from **60W to 45W**.
+- All Odin 3 Portal units will be manufactured and delivered with a maximum charging rate of 45W.
+
+</details>
+</details>
