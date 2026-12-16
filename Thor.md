@@ -15,9 +15,16 @@
 - Fixed a black screen that could occur after opening Thor Settings on the bottom screen and turning the display on and off multiple times.
 - Fixed flickering on the top screen when running power-intensive games on the bottom screen.
 
+#### OTA Downloads
+
+- [Google Drive (Official)](https://drive.google.com/file/d/1kG1099dGDLEK4edC9TIyNgSujbUiWfGj/view?usp=sharing)
+- [Direct Download (Mirror)](https://share.monsterseemonsterdo.com/u/Thor_20261211_ota.zip)
+- [MEGA (Mirror)](https://mega.nz/file/V5oiAIJC#jVxlwfS44PTPA123H3le4izzcZ6bwg8C3zylSKXzkmM)
+
 #### Manual OTA Installation
 
-- Download the [OTA package](https://drive.google.com/file/d/1kG1099dGDLEK4edC9TIyNgSujbUiWfGj/view?usp=sharing) and copy it directly to your SD card. Do not unzip or extract the file.
+- Download the OTA package from one of the links above.
+- Copy the package directly to your SD card. Do not unzip or extract the file.
 - Navigate to Settings > System > Thor OTA.
 - Tap the icon in the top-right corner and select Local Update.
 - Select the downloaded OTA package to begin installation.
