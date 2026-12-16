@@ -1,8 +1,30 @@
-# AYN Thor — Software Changelog
+# AYN Thor - Software Changelog
 
 ## 2026
 <details>
 <summary>View 2026 updates</summary>
+
+### Thor v1.0.0.492 (2026-12-16)
+<details>
+<summary>View changes</summary>
+
+- Improved Wi-Fi 7 compatibility, resolving issues where certain Wi-Fi 7 networks could not be found or connected to.
+- Updated the sensor driver to prevent unexpected restarts during gameplay.
+- Fixed random restarts while the device was in sleep mode on some units.
+- Fixed crashes when loading certain Android games.
+- Fixed a black screen that could occur after opening Thor Settings on the bottom screen and turning the display on and off multiple times.
+- Fixed flickering on the top screen when running power-intensive games on the bottom screen.
+
+#### Manual OTA Installation
+
+- Download the [OTA package](https://drive.google.com/file/d/1kG1099dGDLEK4edC9TIyNgSujbUiWfGj/view?usp=sharing) and copy it directly to your SD card. Do not unzip or extract the file.
+- Navigate to Settings > System > Thor OTA.
+- Tap the icon in the top-right corner and select Local Update.
+- Select the downloaded OTA package to begin installation.
+- Once the update finishes, tap Restart.
+- After rebooting, verify that your device is running v1.0.0.492.
+
+</details>
 
 ### Thor v1.0.0.377 (2026-02-08)
 <details>
@@ -12,7 +34,7 @@
   The Black Theme was reverted to the previous version and set as the default.
 - Added support for **custom audio EQ curves** and included several preset profiles such as:  
   Bass Boost, Treble Boost, Softer, Balanced, Dynamic, Clear, Smooth, and Custom curve options.  
-  (Located under Thor Settings → Equalizer Settings.)
+  (Located under Thor Settings > Equalizer Settings.)
 
 </details>
 
@@ -20,7 +42,7 @@
 <details>
 <summary>View changes</summary>
 
-- Added **OLED Ultra Black Mode** in Odin Settings → Advanced Settings to reduce color shift and the “mura effect” at extremely low brightness levels, especially when dark mode is enabled.
+- Added **OLED Ultra Black Mode** in Odin Settings > Advanced Settings to reduce color shift and the “mura effect” at extremely low brightness levels, especially when dark mode is enabled.
 - Fixed an issue that caused the battery gauge to incorrectly report 1 percent.
 - Added support for automatically binding Home/Return buttons to the active touch screen or the focus-locked screen.
 - Fixed the on-screen volume slider not functioning correctly with Bluetooth earbuds and wired headphones.
@@ -69,7 +91,7 @@
 
 </details>
 
-### Platform Support Update — Linux (2025-10-28)
+### Platform Support Update - Linux (2025-10-28)
 <details>
 <summary>View changes</summary>
 
